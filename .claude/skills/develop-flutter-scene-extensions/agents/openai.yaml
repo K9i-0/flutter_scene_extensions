@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop Flutter Scene Extensions"
+  short_description: "Build and validate Scene extensions and playgrounds"
+  default_prompt: "Use $develop-flutter-scene-extensions to implement and verify this Flutter Scene change."

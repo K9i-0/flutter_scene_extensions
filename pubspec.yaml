@@ -1,0 +1,11 @@
+name: flutter_scene_extensions_workspace
+description: Workspace for community Flutter Scene extensions and runnable validation apps.
+publish_to: none
+
+environment:
+  sdk: ^3.13.0
+
+workspace:
+  - packages/flutter_scene_vrm
+  - apps/vrm_playground
+  - apps/island_playground

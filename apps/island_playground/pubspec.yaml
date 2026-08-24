@@ -1,0 +1,33 @@
+name: flutter_scene_island_playground
+description: An unofficial Flutter Scene island game and performance playground.
+publish_to: 'none'
+resolution: workspace
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_scene:
+    git:
+      url: https://github.com/K9i-0/flutter_scene.git
+      ref: 8d340138f80d1fb5d09d163f62ab836be9379e2e
+      path: packages/flutter_scene
+  hooks: ^2.0.2
+  marionette_flutter: ^0.6.0
+  vector_math: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - flutter_scene_generated/
+    - assets/models/

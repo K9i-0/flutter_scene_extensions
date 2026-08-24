@@ -1,0 +1,16 @@
+.dart_tool/
+.idea/
+.vscode/
+build/
+coverage/
+doc/api/
+flutter_scene_generated/*
+!flutter_scene_generated/.gitignore
+*.iml
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+**/ephemeral/
+**/Pods/
+**/.symlinks/
+**/local.properties
+**/.gradle/
