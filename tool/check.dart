@@ -34,7 +34,7 @@ Future<void> main(List<String> arguments) async {
     await _run('flutter', [
       'build',
       'ios',
-      '--simulator',
+      '--no-codesign',
       '--debug',
     ], directory: 'apps/vrm_playground');
     await _run('flutter', [

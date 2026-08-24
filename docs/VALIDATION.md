@@ -13,7 +13,7 @@ Environment:
 
 - format check across packages, apps, and tooling
 - analyzer and 52 tests across all three workspace members
-- VRM playground macOS, Android, and iOS Simulator debug builds
+- VRM playground macOS, Android, and unsigned iOS device debug builds
 - island playground macOS debug build
 - island playground Web release build
 - island playground Android debug APK build
@@ -33,6 +33,6 @@ Known toolchain warnings:
   SwiftPM, uses CocoaPods' default static linkage, and keeps a checked-in
   `Podfile.lock`. Its `post_integrate` hook also records an explicit
   `Runner -> Pods-Runner` dependency for clean Xcode 26 builds.
-- Current Google ML Kit binaries warn about Apple Silicon support for future
-  iOS 26+ simulator requirements. The simulator build passes on the environment
-  above; physical-device validation remains part of release qualification.
+- Current Google ML Kit binaries do not support the arm64 iOS Simulator used by
+  hosted Apple Silicon runners. CI therefore validates an unsigned iOS device
+  build; physical-device execution remains part of release qualification.
