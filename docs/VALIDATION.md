@@ -31,7 +31,8 @@ Known toolchain warnings:
 - The Google ML Kit iOS plugins still use CocoaPods and do not publish Swift
   Package Manager manifests. The VRM playground therefore explicitly disables
   SwiftPM, uses CocoaPods' default static linkage, and keeps a checked-in
-  `Podfile.lock`.
+  `Podfile.lock`. Its `post_integrate` hook also records an explicit
+  `Runner -> Pods-Runner` dependency for clean Xcode 26 builds.
 - Current Google ML Kit binaries warn about Apple Silicon support for future
   iOS 26+ simulator requirements. The simulator build passes on the environment
   above; physical-device validation remains part of release qualification.

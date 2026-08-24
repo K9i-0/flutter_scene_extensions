@@ -38,3 +38,19 @@ post_install do |installer|
     flutter_additional_ios_build_settings(target)
   end
 end
+
+# Xcode 26 no longer discovers the CocoaPods aggregate target reliably from
+# the linked archive alone. Record an explicit cross-project dependency so a
+# clean `flutter build ios` builds libPods-Runner before linking Runner.
+post_integrate do |installer|
+  runner_project = installer.aggregate_targets.first.user_project
+  pods_project = installer.pods_project
+  runner_target = runner_project.targets.find { |target| target.name == 'Runner' }
+  pods_target = pods_project.targets.find { |target| target.name == 'Pods-Runner' }
+
+  unless runner_project.reference_for_path(pods_project.path)
+    runner_project.main_group.new_file(pods_project.path)
+  end
+  runner_target.add_dependency(pods_target)
+  runner_project.save
+end
