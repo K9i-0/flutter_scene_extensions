@@ -32,8 +32,8 @@ MediaPipeへ検出器を差し替えられる。
 ## 実行
 
 ```bash
-mise exec flutter@3.50.0 -- flutter pub get
-mise exec flutter@3.50.0 -- flutter run -d macos --debug
+mise exec flutter@3.50.1 -- flutter pub get
+mise exec flutter@3.50.1 -- flutter run -d macos --debug
 ```
 
 macOSでは「追跡開始」でカメラ権限を許可すると、内蔵または接続中のカメラを使用する。
