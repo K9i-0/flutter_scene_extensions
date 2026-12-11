@@ -1,5 +1,15 @@
 # Validation record
 
+## 2026-12-11
+
+Switched every member to hosted `flutter_scene: ^0.24.6` on Flutter 3.50.3
+(Dart 3.14.3), macOS arm64. Analyzer reports no issues; tests pass in all
+three members (12 in `flutter_scene_vrm`, including the new source-node mapping
+test against `VRM1_Constraint_Twist_Sample.vrm`). The VRM playground macOS
+debug build loads and renders the sample, and the Happy expression visibly
+changes the face. `dart run tool/check.dart --build`, Android, iOS and Web
+builds were not rerun.
+
 ## 2026-08-24
 
 Environment:

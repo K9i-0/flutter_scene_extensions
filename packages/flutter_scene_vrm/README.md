@@ -5,13 +5,12 @@ Experimental VRM 1.0 runtime support for
 
 The package is the VRM-specific half of a two-layer architecture:
 
-1. The `K9i-0/flutter_scene` fork owns generic glTF morph targets and
-   source-node IDs.
+1. Flutter Scene owns generic glTF import, GPU morph targets, and rendering.
 2. This package parses `VRMC_vrm`, maps preset/custom expressions to generic
    morph targets, and exposes `VrmAvatar.setExpression`.
 
 The current validation scope is VRM 1.0 loading, metadata and humanoid
-discovery, CPU
+discovery,
 expression morphs, and engine-independent `VrmFaceTrackingFrame`,
 `VrmUpperBodyTrackingFrame`, and `VrmArmTrackingFrame` inputs handled by
 `VrmFaceTrackingDriver`. The driver maps normalized head pose across the VRM
@@ -24,16 +23,12 @@ use independent smoothing rates. Camera or detector packages deliberately stay
 in the app layer.
 
 MToon, SpringBone, node constraints, look-at, expression override semantics,
-GPU/per-instance morph weights, and audio lip-sync remain next-stage work.
+and audio lip-sync remain next-stage work.
 
 ## Requirements
 
 - Flutter 3.47.0 or newer
-- the pinned Flutter Scene fork declared in `pubspec.yaml`
-
-The fork is temporary and carries generic glTF capabilities needed by this
-package. Those changes will be proposed upstream only after the package and
-playgrounds are stable.
+- `flutter_scene` 0.24.6 or newer
 
 ## Minimal use
 

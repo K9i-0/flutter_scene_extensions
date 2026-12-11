@@ -465,11 +465,11 @@ class IslandScene extends ChangeNotifier {
     }
     final segmentNode = Node(name: 'SignalBoundarySegments')
       ..raycastable = false
-      ..castsShadows = false
+      ..shadowCastingMode = ShadowCastingMode.off
       ..addComponent(InstancedMeshComponent(segments));
     final pylonNode = Node(name: 'SignalBoundaryPylons')
       ..raycastable = false
-      ..castsShadows = false
+      ..shadowCastingMode = ShadowCastingMode.off
       ..addComponent(InstancedMeshComponent(pylons));
     _signalBoundaryRoot.addAll([segmentNode, pylonNode]);
     _signalBoundaryRadius = radius;
@@ -1057,7 +1057,7 @@ class IslandScene extends ChangeNotifier {
             )
             ..position = vm.Vector3(home.x, home.y + 0.025, home.z)
             ..visible = false
-            ..castsShadows = false
+            ..shadowCastingMode = ShadowCastingMode.off
             ..raycastable = false;
       totalMeshes += model.meshNodes.length;
       _partyRoot.addAll([root, shadowProxy]);
@@ -1587,7 +1587,9 @@ class IslandScene extends ChangeNotifier {
     final proxy = _usesCharacterShadowProxy;
     for (final worker in _workers) {
       for (final node in worker.meshNodes) {
-        node.castsShadows = !proxy;
+        node.shadowCastingMode = proxy
+            ? ShadowCastingMode.off
+            : ShadowCastingMode.on;
       }
       worker.shadowProxy.visible = proxy && worker.root.visible;
     }

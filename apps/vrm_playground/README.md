@@ -5,7 +5,7 @@ FlutterだけでVRMアバターを描画し、カメラ由来の顔情報で動�
 ```text
 Flutter UI + Camera / Vision・ML Kit / Marionette MCP
   -> flutter_scene_vrm (VRM解釈・表情・Humanoid駆動)
-    -> K9i-0/flutter_scene fork (glTF morph targets + rendering)
+    -> flutter_scene (glTF morph targets + rendering)
 ```
 
 ## 検証済み

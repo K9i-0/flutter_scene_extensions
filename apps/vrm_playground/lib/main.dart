@@ -133,7 +133,7 @@ class _VrmLabPageState extends State<VrmLabPage> with WidgetsBindingObserver {
                 child: Padding(
                   padding: EdgeInsets.all(14),
                   child: Text(
-                    '2層検証: Flutter UI / flutter_scene_vrm / flutter_scene fork',
+                    '2層検証: Flutter UI / flutter_scene_vrm / flutter_scene',
                     style: TextStyle(color: Colors.white70),
                   ),
                 ),

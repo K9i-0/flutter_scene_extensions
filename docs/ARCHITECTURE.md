@@ -4,7 +4,7 @@
 Flutter UI, cameras, input, and product features
   -> flutter_scene_vrm
        VRM metadata, humanoid map, expressions, tracking driver
-    -> flutter_scene fork
+    -> flutter_scene
          generic glTF import, morph targets, scene graph, and rendering
 ```
 

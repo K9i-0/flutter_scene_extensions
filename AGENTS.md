@@ -17,7 +17,7 @@ and the Flutter Scene project.
 - Keep `packages/flutter_scene_vrm` free of camera, UI, ML, game, and platform-channel dependencies.
 - Keep playground packages on `publish_to: none`.
 - Keep `flutter_scene_vrm` on `0.x` and `publish_to: none` until its Git dependency can be replaced by a compatible hosted Flutter Scene release.
-- Put generic glTF behavior in the Flutter Scene fork, not in VRM-named APIs.
+- Put generic glTF behavior in upstream Flutter Scene, not in VRM-named APIs.
 - Do not claim parsed-only features are implemented.
 - Do not add or replace models without recording provenance, revision, checksum, license, redistribution, modification, and attribution requirements.
 - Never remove or rewrite embedded VRM license metadata.

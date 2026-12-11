@@ -12,7 +12,7 @@ document it names.
 
 1. Identify whether the change belongs to generic glTF/Scene behavior, the VRM
    extension layer, or a non-published playground.
-2. Keep generic glTF behavior in the pinned Flutter Scene fork. Keep VRM types
+2. Keep generic glTF behavior in upstream Flutter Scene. Keep VRM types
    in `packages/flutter_scene_vrm`. Keep cameras, UI, platform channels, and
    game state in playgrounds.
 3. Add targeted tests with each behavior change. Do not promote parsed-only
