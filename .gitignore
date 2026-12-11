@@ -14,3 +14,4 @@ flutter_scene_generated/*
 **/.symlinks/
 **/local.properties
 **/.gradle/
+.DS_Store
