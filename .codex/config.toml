@@ -2,7 +2,7 @@
 command = "mise"
 args = [
   "exec",
-  "flutter@3.50.2",
+  "flutter@3.50.3",
   "--",
   "dart",
   "pub",
@@ -27,7 +27,7 @@ enabled_tools = [
 
 [mcp_servers.dart-mcp]
 command = "mise"
-args = ["exec", "flutter@3.50.2", "--", "dart", "mcp-server"]
+args = ["exec", "flutter@3.50.3", "--", "dart", "mcp-server"]
 env = {}
 enabled_tools = [
   "launch_app",
